@@ -1,0 +1,4 @@
+CREATE DATABASE mySqlWorks;
+
+CREATE TABLE mySqls;
+
