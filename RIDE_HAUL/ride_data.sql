@@ -40,4 +40,15 @@ WHERE payment_method = 'Card'
 -- No 8
 SELECT	rating
 FROM trips
-WHERE rating = 0
+WHERE rating = 0;
+
+-- No 9
+SELECT *
+FROM trips
+WHERE status = 'Completed'
+ORDER BY city ASC, fare DESC;
+
+-- No 10
+SELECT COUNT(*) AS cancelled_trips
+FROM trips
+WHERE STATUS = 'Cancelled';
